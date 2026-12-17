@@ -1,13 +1,13 @@
 h1{
     text-align:center;
-    color:rgb(243, 87, 160);
+    color:rgb(9, 54, 126);
     font: size 24px;;
 }
 h2{
-    color:rgb(251, 134, 188);
+    text-align:center;
+    color:rgb(80, 91, 247);
 }
 body{
     font-family:"Times New Roman";
     background-color: rgb(255, 255, 255);
 }
-
